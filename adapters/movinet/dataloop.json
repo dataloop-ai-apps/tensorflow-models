@@ -9,7 +9,7 @@
     "Category": "Model",
     "Computer Vision": "Video Classification",
     "Media Type": ["Video"],
-    "Deployed By": "DDOE",
+    "Deployed By": "Dataloop",
     "License": "Apache 2.0"
   },
   "codebase": {
