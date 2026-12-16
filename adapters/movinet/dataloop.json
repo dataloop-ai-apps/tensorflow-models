@@ -67,29 +67,29 @@
               {
                 "type": "Model",
                 "name": "model",
-                "description": "DDOE Model Entity"
+                "description": "Model Entity"
               },
               {
                 "type": "Dataset",
                 "name": "dataset",
-                "description": "DDOE Dataset Entity"
+                "description": "Dataset Entity"
               },
               {
                 "type": "Json",
                 "name": "filters",
-                "description": "DDOE Filter DQL"
+                "description": "Filter DQL"
               }
             ],
             "output": [
               {
                 "type": "Model",
                 "name": "model",
-                "description": "DDOE Model Entity"
+                "description": "Model Entity"
               },
               {
                 "type": "Dataset",
                 "name": "dataset",
-                "description": "DDOE Dataset Entity"
+                "description": "Dataset Entity"
               }
             ],
             "displayName": "Evaluate a Model",
@@ -132,7 +132,7 @@
               {
                 "type": "Json",
                 "name": "filters",
-                "description": "DDOE Filter DQL"
+                "description": "Filter DQL"
               }
             ],
             "output": [],
@@ -147,14 +147,14 @@
               {
                 "type": "Model",
                 "name": "model",
-                "description": "DDOE Model Entity"
+                "description": "Model Entity"
               }
             ],
             "output": [
               {
                 "type": "Model",
                 "name": "model",
-                "description": "DDOE Model Entity"
+                "description": "Model Entity"
               }
             ],
             "displayName": "Train a Model",
